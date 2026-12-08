@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T00:19:23+00:00",
+  "last_updated": "2026-12-08T22:13:20+00:00",
   "totals_by_status": [
     {
       "status": "cleared",
@@ -8,8 +8,8 @@
     },
     {
       "status": "active",
-      "permit_count": 3756,
-      "units_created": 5996
+      "permit_count": 3757,
+      "units_created": 5997
     }
   ],
   "unmatched_address_count": 55,
