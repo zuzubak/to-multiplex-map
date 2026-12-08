@@ -3520,9 +3520,9 @@ permit_num,description_hash,construction_type,unit_form,model
 24 253955 BLD,3d31709c589f8943a4a0a780670c188b,new_building,standard,claude-haiku-4-5
 24 253962 BLD,5026c5aab528555744fb5df026aeadf5,aboveground_units,standard,claude-haiku-4-5
 24 254294 BLD,6cf35a98600789256da4140642c869e5,new_building,standard,claude-haiku-4-5
-24 254302 BLD,c4df609affc45008644ad4a2f1a009f7,new_building,standard,claude-haiku-4-5
-24 254304 BLD,21ee6e090bb91000250f25fffc3889a7,new_building,standard,claude-haiku-4-5
-24 254305 BLD,0114f387a3b2751a89ae3566400a85b2,new_building,standard,claude-haiku-4-5
+24 254302 BLD,f7c59a48616c35cda5fc2eb50df2a4dd,new_building,standard,claude-haiku-4-5
+24 254304 BLD,20f8ba9fb0fb134af4524d4247a46207,new_building,standard,claude-haiku-4-5
+24 254305 BLD,4b4b6b015a0354397165149800c742b8,new_building,standard,claude-haiku-4-5
 24 254311 BLD,5d04e20eb6a943647273979826197345,new_building,standard,claude-haiku-4-5
 24 254369 BLD,4a4d9362c02dd64329023e5ffe73bbf3,aboveground_units,standard,claude-haiku-4-5
 24 254462 BLD,43e012b0b7d159312c3c68dad94a3a09,basement_units,basement_or_secondary_suite,claude-haiku-4-5
