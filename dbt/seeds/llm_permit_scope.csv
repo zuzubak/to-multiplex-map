@@ -3355,6 +3355,7 @@ permit_num,description_hash,construction_type,unit_form,model
 24 240686 BLD,26883addaa033156505158ff81b4c0e2,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 24 240839 BLD,3b5a51bf8d87be49a859d62934a019b2,laneway_garden_suite,standard,claude-haiku-4-5
 24 240954 BLD,84068589cf23ffd52046e1eebed43481,laneway_garden_suite,basement_or_secondary_suite,claude-haiku-4-5
+24 240976 BLD,1943a1cd434a4b5dab199b46f033bf80,new_building,standard,claude-haiku-4-5
 24 241121 BLD,90983609b97a7d168a1d0bf5a5437306,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 24 241124 BLD,9c2747e8c868b9bc3bfdd03229ee4df0,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 24 241173 BLD,55dc6add4189beeaad146dac25b5c64e,basement_units,basement_or_secondary_suite,claude-haiku-4-5
@@ -5695,7 +5696,7 @@ permit_num,description_hash,construction_type,unit_form,model
 26 130668 BLD,3e4b8bfbf8561c1830256fd5369c58e4,aboveground_units,standard,claude-haiku-4-5
 26 130825 BLD,a8757163fa497d2a14187d6a99b4b8a8,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 130890 BLD,157279dd80affb3fde69d5638248599c,no_unit_change,standard,claude-haiku-4-5
-26 130931 BLD,43d654910122437f468af19fe7cffbad,aboveground_units,standard,claude-haiku-4-5
+26 130931 BLD,70159e361ed6b0db219ca8c91b084054,aboveground_units,standard,claude-haiku-4-5
 26 131104 BLD,5733c344174971f1c23b369c093908a3,new_building,standard,claude-haiku-4-5
 26 131151 BLD,334c8d1ab44f03ada5aae042783678b9,laneway_garden_suite,standard,claude-haiku-4-5
 26 131227 BLD,087c22c21e3e50e96baaf2bdf663393b,laneway_garden_suite,standard,claude-haiku-4-5
@@ -6354,7 +6355,7 @@ permit_num,description_hash,construction_type,unit_form,model
 26 192183 BLD,f16659e8ed2491cfc0ec196c7f67ccb6,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 192214 BLD,583ac08d998598ed2b89cf506fac9db9,laneway_garden_suite,standard,claude-haiku-4-5
 26 192924 BLD,0ff7992e8d1b20c6c194e5363fade42d,new_building,standard,claude-haiku-4-5
-26 192969 BLD,7eb7534a74eb9cf3dba83ec68d1f840d,new_building,standard,claude-haiku-4-5
+26 192969 BLD,88ad514df3275c1a91a479a66e455b85,new_building,standard,claude-haiku-4-5
 26 193049 BLD,d149910b24bf861f3a18359c9184b1a1,new_building,standard,claude-haiku-4-5
 26 193063 BLD,e3820ec3af4c3e892fd6f1fa6de5ac5f,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 193378 BLD,5ef4a170b3909c1a63359bbb193875b9,new_building,standard,claude-haiku-4-5
@@ -6676,7 +6677,7 @@ permit_num,description_hash,construction_type,unit_form,model
 26 220750 BLD,93b92683c6f2937042f7d5c61f119608,laneway_garden_suite,standard,claude-haiku-4-5
 26 220753 BLD,1782e7f34b8c0565f33c5341b346101b,new_building,standard,claude-haiku-4-5
 26 220756 BLD,89075454ed03ff671f5f56d525512618,new_building,basement_or_secondary_suite,claude-haiku-4-5
-26 220814 BLD,456f1f0e90b551adcea7a247d16d36b0,aboveground_units,standard,claude-haiku-4-5
+26 220814 BLD,2e085ccb762b287135c7c8b669760c57,aboveground_units,standard,claude-haiku-4-5
 26 220820 BLD,d101600bbf64f7a6bbfabaeffae035ec,laneway_garden_suite,standard,claude-haiku-4-5
 26 220940 BLD,eaa6d5ead896c2280c2418631dfbc4e7,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 221013 BLD,e635ddf2d6d08c2abca1c182b350e42e,basement_units,basement_or_secondary_suite,claude-haiku-4-5
@@ -6987,7 +6988,7 @@ permit_num,description_hash,construction_type,unit_form,model
 26 246027 BLD,0c7f62b5fcd125771e20ab947243e531,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 246038 BLD,43a78034468e7259e6bab481d5734450,new_building,standard,claude-haiku-4-5
 26 246059 BLD,c9c0be6dcbbb64e9ae180ef17d970362,aboveground_units,basement_or_secondary_suite,claude-haiku-4-5
-26 246119 BLD,bef0c16363db237f75d211eadaca8849,basement_units,basement_or_secondary_suite,claude-haiku-4-5
+26 246119 BLD,620dc9695c1ee871178e5979d47d18fd,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 246150 BLD,da2b74eba81b13571ad12326c0faffd7,new_building,standard,claude-haiku-4-5
 26 246224 BLD,396c49334a757c2a7175d4cdb19c8a79,new_building,standard,claude-haiku-4-5
 26 246228 BLD,7c9be4385c6b3c7c586d5b70e3626fd6,basement_units,basement_or_secondary_suite,claude-haiku-4-5
@@ -7180,11 +7181,12 @@ permit_num,description_hash,construction_type,unit_form,model
 26 259250 BLD,bb920f52506a57c06f7919ec14b362a7,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 259286 BLD,a7307015e3daf221d8e95a97c890e350,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 259351 BLD,d86afb5a33a554747cc1bbeaaba6f0fe,basement_units,basement_or_secondary_suite,claude-haiku-4-5
+26 259620 BLD,be0c1f45c9c9700c5a8062e0dfa9dc2d,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 260089 BLD,6cbb77e29b1e7cb4a9c1ff55ce5ab9ca,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 260096 BLD,7370afad4dc10b7c7e72241ea9cf69ab,new_building,standard,claude-haiku-4-5
 26 260192 BLD,ecf7ce9602072eb2a0ab44ab72fcf431,laneway_garden_suite,standard,claude-haiku-4-5
 26 260236 BLD,c36b446c9e53bbce693a4e648113f3c8,basement_units,basement_or_secondary_suite,claude-haiku-4-5
-26 260286 BLD,9cc4d43799b69b19516ffeb9e46d282b,aboveground_units,basement_or_secondary_suite,claude-haiku-4-5
+26 260286 BLD,acaf5b77792f28fc080e008a304a9005,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 260393 BLD,3c3aa208c23740dec42dcf714a3ac1b8,new_building,basement_or_secondary_suite,claude-haiku-4-5
 26 260398 BLD,834b3a1f1f92dc07f7fb5fbb32dff7a9,laneway_garden_suite,standard,claude-haiku-4-5
 26 260416 BLD,5101adc6816cb7c9c9482964baa90e7c,basement_units,basement_or_secondary_suite,claude-haiku-4-5
@@ -7266,7 +7268,7 @@ permit_num,description_hash,construction_type,unit_form,model
 26 265368 BLD,4f82973f527a319ea7b4e71c680c0c39,laneway_garden_suite,standard,claude-haiku-4-5
 26 265602 BLD,678e29a0a0987e9173aa7c75dde432db,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 265698 BLD,ff4b87221618d3f9c934b97da26695a1,basement_units,basement_or_secondary_suite,claude-haiku-4-5
-26 265736 BLD,8e413f539ea2ae876d097f981955a518,new_building,standard,claude-haiku-4-5
+26 265736 BLD,59abbbc821120cb8ffbefc25a64bada0,new_building,standard,claude-haiku-4-5
 26 265743 BLD,03dc43d95a7865d5b0d1b60fa3ed4c1e,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 265782 BLD,39926ef1c6e168cabd6476916edddbcc,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 265846 BLD,7d7cf43369748503859725356d278f3b,basement_units,basement_or_secondary_suite,claude-haiku-4-5
@@ -7443,7 +7445,7 @@ permit_num,description_hash,construction_type,unit_form,model
 26 278293 BLD,c5855f450c3b32b76c8566b6c67410e6,new_building,standard,claude-haiku-4-5
 26 278482 BLD,f3ecb493682e1d41bfb7517612a3365b,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 278495 BLD,9a9003a8923820b5fda5b10f645c35ac,basement_units,basement_or_secondary_suite,claude-haiku-4-5
-26 278500 BLD,14b37776c439e30bac017f5ae130df6f,basement_units,basement_or_secondary_suite,claude-haiku-4-5
+26 278500 BLD,4f1bb3459abb640754baba5c3eaa3382,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 278560 BLD,f17d89375fc2c54701e55b729e5bc691,new_building,standard,claude-haiku-4-5
 26 278565 BLD,d5ad089bb6a7743f4394d38e18bf54cf,laneway_garden_suite,standard,claude-haiku-4-5
 26 278652 BLD,1f19ce55cca5c8e86d6a94e9933e8a98,basement_units,basement_or_secondary_suite,claude-haiku-4-5
@@ -7502,3 +7504,9 @@ permit_num,description_hash,construction_type,unit_form,model
 26 281418 BLD,b4debdcc17e222bd385ff10dfc545eda,laneway_garden_suite,standard,claude-haiku-4-5
 26 281438 BLD,884809e62a2a1db56ce2527231edd6af,basement_units,basement_or_secondary_suite,claude-haiku-4-5
 26 281552 BLD,654fdf6fdf45385c35ac42c13f6c0962,aboveground_units,standard,claude-haiku-4-5
+26 281819 BLD,f4275ccf14f9ee6b9662825fff0a060b,aboveground_units,standard,claude-haiku-4-5
+26 281832 BLD,be39c01b47fbe0252bc29e5de15fba6b,laneway_garden_suite,standard,claude-haiku-4-5
+26 281881 BLD,190bd0d710de42591716863ddfd4d943,basement_units,basement_or_secondary_suite,claude-haiku-4-5
+26 281970 BLD,042a34a5f5207cb63814d1f697b2900d,basement_units,basement_or_secondary_suite,claude-haiku-4-5
+26 282041 BLD,7a1d77ad00b551eabe55bad044ab86cc,basement_units,basement_or_secondary_suite,claude-haiku-4-5
+26 282201 BLD,0c6686e1561382939d52da034de5a936,laneway_garden_suite,standard,claude-haiku-4-5

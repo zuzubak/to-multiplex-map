@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-13T02:33:19+00:00",
+  "last_updated": "2026-12-14T02:21:33+00:00",
   "totals_by_status": [
     {
-      "status": "cleared",
-      "permit_count": 2836,
-      "units_created": 3394
+      "status": "active",
+      "permit_count": 3742,
+      "units_created": 5937
     },
     {
-      "status": "active",
-      "permit_count": 3747,
-      "units_created": 5955
+      "status": "cleared",
+      "permit_count": 2840,
+      "units_created": 3402
     }
   ],
   "unmatched_address_count": 57,
   "earliest_application_date": "2022-01-01",
-  "latest_application_date": "2026-12-10"
+  "latest_application_date": "2026-12-11"
 }
